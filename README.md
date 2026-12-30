@@ -1,3 +1,5 @@
+**Español** · [English](README.en.md)
+
 # Charis · Identidad visual
 
 ![Lámina de identidad de Charis](identidad.png)
@@ -26,7 +28,10 @@ Fraunces da forma a la firma y los titulares. Inter se usa en párrafos, control
 ## Perfil de GitHub
 
 - [Avatar de 512 px](github/avatar.png) y [original vectorial](github/avatar.svg).
-- [Portada](github/profile/portada.jpg) y [firma superpuesta](github/firma.svg).
-- La presentación se mantiene en [OpenCharis/.github](https://github.com/OpenCharis/.github/blob/main/profile/README.md).
+- [Portada en español](github/profile/portada.jpg) y [firma](github/firma.svg).
+- [Portada en inglés](github/profile/portada.en.jpg) y [firma](github/firma.en.svg).
+- [Portada bilingüe](github/profile/portada.es-en.jpg) y [firma](github/firma.es-en.svg) para el [perfil de la organización](https://github.com/OpenCharis/.github/blob/main/profile/README.md).
 
-La ilustración del olivo se generó con IA. Para editar la portada, superpón `github/firma.svg` a `ilustracion/olivo.png` en un lienzo de 1774 × 887 px. En la lámina, la portada ocupa 1440 × 720 px en la posición (0, 80) sobre `marca/lamina-base.svg`.
+La ilustración del olivo se generó con IA. Para editar una portada, superpón la firma del idioma elegido a `ilustracion/olivo.png` en un lienzo de 1774 × 887 px. En la lámina, la portada ocupa 1440 × 720 px en la posición (0, 80) sobre la base [en español](marca/lamina-base.svg) o [en inglés](marca/lamina-base.en.svg).
+
+[Cómo colaborar](https://github.com/OpenCharis/.github/blob/main/CONTRIBUTING.md) · [Norma bilingüe](AGENTS.md)
